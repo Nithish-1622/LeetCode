@@ -1,14 +1,16 @@
 class NumArray {
 public:
-    vector<int> preSum;
-    NumArray(vector<int>& nums): preSum(nums) {
-        for (int i = 1; i < preSum.size(); ++i)
-            preSum[i] = preSum[i] + preSum[i-1]; 
+    vector<int> prefix;
+    NumArray(vector<int>& nums) {
+         int n = nums.size();
+        prefix.resize(n+1,0);
+            for(int i=0;i<n;i++){
+                prefix[i+1] = prefix[i]+nums[i];      
+            }
     }
     
     int sumRange(int left, int right) {
-        if (left==0) return preSum[right];
-        return preSum[right]-preSum[left-1];
+        return prefix[right+1] - prefix[left];
     }
 };
 
