@@ -177,6 +177,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Nithish-1622/LeetCode/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Nithish-1622/LeetCode/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Nithish-1622/LeetCode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
+| [2562-find-the-array-concatenation-value](https://github.com/Nithish-1622/LeetCode/tree/main/2562-find-the-array-concatenation-value/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Nithish-1622/LeetCode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/Nithish-1622/LeetCode/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Nithish-1622/LeetCode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
@@ -319,6 +320,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [2079-watering-plants](https://github.com/Nithish-1622/LeetCode/tree/main/2079-watering-plants/) | Medium |
 | [2105-watering-plants-ii](https://github.com/Nithish-1622/LeetCode/tree/main/2105-watering-plants-ii/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nithish-1622/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2562-find-the-array-concatenation-value](https://github.com/Nithish-1622/LeetCode/tree/main/2562-find-the-array-concatenation-value/) | Easy |
 | [2974-minimum-number-game](https://github.com/Nithish-1622/LeetCode/tree/main/2974-minimum-number-game/) | Easy |
 | [3360-stone-removal-game](https://github.com/Nithish-1622/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Nithish-1622/LeetCode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
@@ -411,6 +413,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Nithish-1622/LeetCode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2105-watering-plants-ii](https://github.com/Nithish-1622/LeetCode/tree/main/2105-watering-plants-ii/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Nithish-1622/LeetCode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [2562-find-the-array-concatenation-value](https://github.com/Nithish-1622/LeetCode/tree/main/2562-find-the-array-concatenation-value/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nithish-1622/LeetCode/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Nithish-1622/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Recursion
