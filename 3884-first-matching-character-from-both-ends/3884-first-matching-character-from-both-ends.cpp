@@ -1,10 +1,10 @@
 class Solution {
 public:
     int firstMatchingIndex(string s) {
-        int nan=s.size();
-        for(int ven=0;ven<=nan/2;ven++){
-            if(s[ven]==s[nan-ven-1])
-                return ven;
+        int c  = 0;
+        int n = s.size();
+        for(int i=0; i<n; i++){
+            if(s[i] == s[n-i-1] ) return i;;
         }
         return -1;
     }
