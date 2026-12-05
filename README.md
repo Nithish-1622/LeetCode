@@ -306,6 +306,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Nithish-1622/LeetCode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Nithish-1622/LeetCode/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Nithish-1622/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nithish-1622/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -420,6 +421,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [2562-find-the-array-concatenation-value](https://github.com/Nithish-1622/LeetCode/tree/main/2562-find-the-array-concatenation-value/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Nithish-1622/LeetCode/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Nithish-1622/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nithish-1622/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
