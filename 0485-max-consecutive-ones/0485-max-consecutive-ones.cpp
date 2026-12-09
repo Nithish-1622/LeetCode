@@ -2,15 +2,15 @@ class Solution {
 public:
     int findMaxConsecutiveOnes(vector<int>& nums) {
         int c = 0;
-        int mac = 0;
+        int max_sum = 0;
         for(int i=0;i<nums.size();i++){
-            if(nums[i]){
+            if(nums[i] == 1){
                 c++;
-                mac = max(mac,c);
+                max_sum = max(max_sum,c);
             }else{
                 c = 0;
             }
         }
-        return mac;
+        return max_sum;
     }
 };
