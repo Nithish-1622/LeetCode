@@ -6,13 +6,12 @@ public:
             pos[nums[i]] = i;
         }
         for( auto op : operations){
-            int o = op[0];
-            int n = op[1];
-            int idx = pos[o];
-            nums[idx] = n;
-
-            pos.erase(o);
-            pos[n] = idx;
+            // operations [o , n]  -> loop it 
+            int o = op[0], n = op[1];
+            int idx = pos[o];  // store the old pos -> [1,3] - 1
+            nums[idx] = n; // nums[1] = 3
+            pos.erase(o);  // erases one iterated list
+            pos[n] = idx; 
         }
         return nums;
     }
