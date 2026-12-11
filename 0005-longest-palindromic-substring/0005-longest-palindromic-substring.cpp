@@ -1,30 +1,39 @@
+
 class Solution {
 public:
-    string longestPalindrome(string s) {
-        int n = s.size();
-        if (n == 0) return "";
-        int start = 0, maxLen = 1;
-        for (int i = 0; i < n; i++) {
-            int l = i, r = i;
-            while (l >= 0 && r < n && s[l] == s[r]) {
-                if (r - l + 1 > maxLen) {
-                    start = l;
-                    maxLen = r - l + 1;
-                }
-                l--;
-                r++;
+
+    void expand(string& s, int l, int r, int& start, int& maxLen) {
+
+        while (l >= 0 && r < s.size() && s[l] == s[r]) {
+
+            int len = r - l + 1;
+
+            if (len > maxLen) {
+                maxLen = len;
+                start = l;
             }
-            l = i;
-            r = i + 1;
-            while (l >= 0 && r < n && s[l] == s[r]) {
-                if (r - l + 1 > maxLen) {
-                    start = l;
-                    maxLen = r - l + 1;
-                }
-                l--;
-                r++;
-            }
+
+            l--;
+            r++;
         }
+    }
+
+    string longestPalindrome(string s) {
+
+        int n = s.size();
+
+        int start = 0;
+        int maxLen = 1;
+
+        for (int i = 0; i < n; i++) {
+
+            // Odd length palindrome
+            expand(s, i, i, start, maxLen);
+
+            // Even length palindrome
+            expand(s, i, i + 1, start, maxLen);
+        }
+
         return s.substr(start, maxLen);
     }
 };
