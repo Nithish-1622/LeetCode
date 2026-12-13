@@ -1,15 +1,11 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        unordered_map<int , int> mp;
-        for(int x : nums) {
-            mp[x]++;
+        int x = nums[0];
+        for(int i = 1; i< nums.size() ; i++){
+            x = x ^ nums[i];
         }
-        for(auto [key,value] : mp){
-            if(value == 1){
-                return key;
-            }
-        }
-        return 1;
+        return x;
     }
+
 };
