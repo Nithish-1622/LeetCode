@@ -67,6 +67,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0371-sum-of-two-integers](https://github.com/Nithish-1622/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0415-add-strings](https://github.com/Nithish-1622/LeetCode/tree/main/0415-add-strings/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Nithish-1622/LeetCode/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Nithish-1622/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/Nithish-1622/LeetCode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/Nithish-1622/LeetCode/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
@@ -535,6 +536,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0338-counting-bits](https://github.com/Nithish-1622/LeetCode/tree/main/0338-counting-bits/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/Nithish-1622/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0461-hamming-distance](https://github.com/Nithish-1622/LeetCode/tree/main/0461-hamming-distance/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0832-flipping-an-image](https://github.com/Nithish-1622/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/Nithish-1622/LeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Dynamic Programming
@@ -812,10 +814,12 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0994-rotting-oranges](https://github.com/Nithish-1622/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
