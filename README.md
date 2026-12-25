@@ -495,6 +495,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0071-simplify-path](https://github.com/Nithish-1622/LeetCode/tree/main/0071-simplify-path/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0155-min-stack](https://github.com/Nithish-1622/LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/Nithish-1622/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/Nithish-1622/LeetCode/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -563,6 +564,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0098-validate-binary-search-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/Nithish-1622/LeetCode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -596,6 +598,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0098-validate-binary-search-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/Nithish-1622/LeetCode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -822,6 +825,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0094-binary-tree-inorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
