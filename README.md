@@ -615,6 +615,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0183-customers-who-never-order](https://github.com/Nithish-1622/LeetCode/tree/main/0183-customers-who-never-order/) | Easy |
 | [0184-department-highest-salary](https://github.com/Nithish-1622/LeetCode/tree/main/0184-department-highest-salary/) | Medium |
 | [0196-delete-duplicate-emails](https://github.com/Nithish-1622/LeetCode/tree/main/0196-delete-duplicate-emails/) | Easy |
+| [0197-rising-temperature](https://github.com/Nithish-1622/LeetCode/tree/main/0197-rising-temperature/) | Easy |
 | [0511-game-play-analysis-i](https://github.com/Nithish-1622/LeetCode/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Nithish-1622/LeetCode/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0595-big-countries](https://github.com/Nithish-1622/LeetCode/tree/main/0595-big-countries/) | Easy |
