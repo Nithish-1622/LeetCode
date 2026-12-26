@@ -19,7 +19,7 @@ public:
         queue<TreeNode*> q;
         q.push(root);
         vector<int> ans;
-        ans.push_back(root->val);
+
         while(!q.empty()){
             int ls = q.size();
             long long sum = 0;
@@ -34,7 +34,7 @@ public:
         }
         int c = *max_element(ans.begin() , ans.end());
         int index = find(ans.begin(), ans.end(), c) - ans.begin();
-        return index==0 ? 1 :index;
+        return index+1;
 
     }
 };
