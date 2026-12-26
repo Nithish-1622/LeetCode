@@ -565,6 +565,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0102-binary-tree-level-order-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/Nithish-1622/LeetCode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -599,6 +600,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0102-binary-tree-level-order-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/Nithish-1622/LeetCode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -826,11 +828,13 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0098-validate-binary-search-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0994-rotting-oranges](https://github.com/Nithish-1622/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
