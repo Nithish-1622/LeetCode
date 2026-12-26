@@ -567,6 +567,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Nithish-1622/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/Nithish-1622/LeetCode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -603,6 +604,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0145-binary-tree-postorder-traversal](https://github.com/Nithish-1622/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Nithish-1622/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/Nithish-1622/LeetCode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -833,6 +835,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Nithish-1622/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -841,6 +844,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0637-average-of-levels-in-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Nithish-1622/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0994-rotting-oranges](https://github.com/Nithish-1622/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Nithish-1622/LeetCode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
