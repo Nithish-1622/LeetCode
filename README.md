@@ -212,6 +212,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nithish-1622/LeetCode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Nithish-1622/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/Nithish-1622/LeetCode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nithish-1622/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Nithish-1622/LeetCode/tree/main/3974-maximum-total-sum-of-k-selected-elements/) | Medium |
 | [4024-nearest-available-drone](https://github.com/Nithish-1622/LeetCode/tree/main/4024-nearest-available-drone/) | Easy |
 ## Enumeration
@@ -383,6 +384,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Nithish-1622/LeetCode/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Nithish-1622/LeetCode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/Nithish-1622/LeetCode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nithish-1622/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
