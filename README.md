@@ -867,4 +867,8 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Nithish-1622/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Nithish-1622/LeetCode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
