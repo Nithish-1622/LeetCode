@@ -310,6 +310,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nithish-1622/LeetCode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Nithish-1622/LeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/Nithish-1622/LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nithish-1622/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Nithish-1622/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1927-sum-game](https://github.com/Nithish-1622/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Nithish-1622/LeetCode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
@@ -483,6 +484,7 @@ Each problem has its own dedicated directory, named in the format `XXXX-problem-
 | [0930-binary-subarrays-with-sum](https://github.com/Nithish-1622/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/Nithish-1622/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Nithish-1622/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nithish-1622/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Nithish-1622/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Nithish-1622/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2540-minimum-common-value](https://github.com/Nithish-1622/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
